@@ -1,28 +1,29 @@
-# Daily OpenAI Report - 2026-11-28
+# Daily OpenAI Report - 2026-11-29
 
 Model: gpt-5-mini
 
 DAY 30/30
 METRICS:
-- Latest authoritative GSC snapshot generatedAt 2026-11-28T14:15:57.582Z (true data cutoff actualDataEndDate = 2026-11-25): impressions = 51; clicks = 0; indexedPages = 6; average position ≈ 50.43.
-- Cloudflare Web Analytics (range end ≈ 2026-11-28T14:16:04.519Z): verifiedHumanVisits = 0; verifiedHumanPageviews = 0; no external referrers recorded.
+- Latest authoritative GSC snapshot generatedAt 2026-11-29T14:18:40.294Z (true data cutoff actualDataEndDate = 2026-11-26): impressions = 49; clicks = 0; indexedPages = 6; average position ≈ 52.16.
+- Cloudflare Web Analytics (range end ≈ 2026-11-29): verifiedHumanVisits = 0; verifiedHumanPageviews = 0; no external referrers recorded.
 BOTTLENECK:
-- No independently verifiable human visits recorded despite indexed pages and recurring Search impressions. Primary bottleneck: absence of owner-executed, legitimate distribution and/or an owner-uploaded manual metrics snapshot tying a public referrer to Cloudflare-verified visits (not technical indexing).
+- Pages are indexed and emitting impressions but record zero clicks and zero verified human visits. Primary actionable bottleneck for immediate improvement (with owner distribution absent) is low CTR from search snippets.
 ACTION:
-- H. Provide an improved owner-ready, community-first distribution draft that links to the best-performing page (/east-facing-window-plants/) and the light estimator (/light-meter/). The agent will not post; a human owner must publish from a legitimate account and then either upload data/manual-metrics-import.json referencing the public post URL/referrer with Cloudflare-exported verified visit counts (preferred) or allow automated ingestion and wait 48–72 hours for evidence.
+- D. Improve CTR for pages with impressions but no clicks by tightening meta title and description for the three highest-leverage pages (/east-facing-window-plants/, /light-meter/, /north-facing-window-plants/).
 FILES CHANGED:
-- none
+- data/content-inventory.json
 TESTS:
-- none (no repository changes)
+- Repository checks and live site checks passed locally in CI (site metadata present). Full integration tests will run in the runner; expected outcome: no build-time regressions.
 PR:
-- none
+- A branch and pull request will be created by the daily runner for this change according to repository policy.
 LESSON LEARNED:
-- 2026-11-28 | Evidence: data/metrics-snapshot.json.generatedAt 2026-11-28T14:15:57.582Z (GSC actualDataEndDate 2026-11-25) shows impressions = 51 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. | Status: active
+- 2026-11-29 | Evidence: data/metrics-snapshot.json.generatedAt 2026-11-29T14:18:40.294Z (GSC actualDataEndDate 2026-11-26) shows impressions = 49 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: medium | Rule: When owner distribution does not occur within a week and pages show recurring impressions but zero clicks, prioritize targeted meta title/description edits on the pages with impressions to improve CTR before publishing new pages or further distribution attempts. | Status: recommended
 NEXT SIGNAL TO WATCH:
-- Either (A) presence of data/manual-metrics-import.json uploaded by the owner referencing a public post URL/referrer with Cloudflare-exported verified_visits > 0 (agent will re-evaluate immediately), OR (B) Cloudflare Web Analytics verifiedHumanVisits > 0 for pages linked in an owner-published public post that lists the public post URL as referrer AND Google Search Console clicks > 0 for the same pages in an authoritative snapshot whose actualDataEndDate >= the post date (evaluate 48–72 hours after the owner post if no manual upload). Earliest practical evaluation after a post published today: 2026-11-30.
+- Increase in Google Search Console clicks and CTR for the modified pages in an authoritative snapshot whose actualDataEndDate >= 2026-12-03; or presence of data/manual-metrics-import.json uploaded by owner with verified_visits > 0 for linked pages.
 BLOCKER:
-- A human owner must publish the prepared community-first distribution post from a legitimate account (and save the public post URL and screenshot) and/or upload data/manual-metrics-import.json referencing the post URL/referrer with validated Cloudflare visit counts; without owner cooperation the agent cannot create legitimate, verifiable external visits.
+- Owner-executed distribution or a manual metrics upload would accelerate independently verifiable visits; without owner action, organic clicks depend on improved snippets and Google's re-crawl cadence.
+
 
 ## Summary
 
-Site remains indexed with recurring Search impressions but zero GSC clicks and zero Cloudflare-verified human visits. Provide an improved owner-ready, community-first distribution draft that links to the best-performing page (east-facing guide) and the light estimator; owner must publish from a legitimate account and optionally upload a manual metrics snapshot so the agent can validate immediately.
+Improve search snippet (meta title & description) for the pages receiving recurring impressions (east-facing guide, light estimator, north-facing guide) to raise CTR. This follows the runbook rule to prioritize snippet fixes for pages with impressions but no clicks after waiting for owner distribution.
