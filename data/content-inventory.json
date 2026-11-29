@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-01",
+  "updated": "2026-11-29",
   "siteDomain": "https://windowplantlab.com",
   "pages": [
     {
@@ -30,9 +30,9 @@
       ],
       "canonical": "https://windowplantlab.com/light-meter/",
       "indexed": "unknown",
-      "meta_title": "Plant Light Estimator — window direction & distance guide",
-      "meta_description": "Quick estimator: enter window direction, distance, and obstructions to get a practical light rating for your spot — no meter required. Useful for renters who need placement advice fast.",
-      "lastUpdated": "2026-07-23"
+      "meta_title": "Plant Light Estimator — Quick window direction & distance tool",
+      "meta_description": "Estimate indoor light without a meter: enter window direction, distance, and obstructions for a practical light rating and placement advice. Built for renters who need fast, actionable guidance.",
+      "lastUpdated": "2026-11-29"
     },
     {
       "path": "/plant-distance-calculator/",
@@ -62,13 +62,13 @@
       ],
       "canonical": "https://windowplantlab.com/north-facing-window-plants/",
       "indexed": "unknown",
-      "meta_title": "North-facing window plants — best choices & placement tips for low-light apartments",
-      "meta_description": "Plants that tolerate north-facing windows, placement zones, and simple care tips. Quick guidance for renters who want reliable low-light houseplants without guesswork.",
+      "meta_title": "North-Facing Window Plants — Low-light checklist & best choices for apartments",
+      "meta_description": "Compact checklist and recommended plants for north-facing windows. Quick care tips and placement zones to help renters choose low-light winners without guesswork.",
       "on_page_components": [
         "quick_checklist",
         "recommended_plants_table"
       ],
-      "lastUpdated": "2026-08-01"
+      "lastUpdated": "2026-11-29"
     },
     {
       "path": "/east-facing-window-plants/",
@@ -83,9 +83,9 @@
       ],
       "canonical": "https://windowplantlab.com/east-facing-window-plants/",
       "indexed": "unknown",
-      "meta_title": "East-Facing Window Plants: Morning-Sun Placement Guide",
-      "meta_description": "Choose plants for an east-facing window using practical distance zones, morning-sun tolerance, warning signs, and apartment-specific placement advice.",
-      "lastUpdated": "2026-07-26"
+      "meta_title": "East-Facing Window Plants — Morning-sun starter plants & placement zones",
+      "meta_description": "Find plants that love morning sun and exact distance zones for east-facing windows. Quick placement tips plus a light estimator to pick the right spot for renters.",
+      "lastUpdated": "2026-11-29"
     },
     {
       "path": "/low-light-plant-placement-checklist/",
