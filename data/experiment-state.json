@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 78,
+      "impressions": 85,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -110,9 +110,17 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "best plants for east facing window",
           "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 46
+        },
+        {
+          "page": "https://windowplantlab.com/east-facing-window-plants/",
+          "query": "best plants for east-facing window",
+          "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 29
+          "position": 46
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -134,9 +142,9 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "east facing window plants",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 59.5
+          "position": 66.33333333333333
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -193,6 +201,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 80
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "houseplants for north facing windows",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 88
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -283,7 +299,7 @@
           "position": 97
         }
       ],
-      "lastApiCheck": "2026-12-07T17:06:38.694Z",
+      "lastApiCheck": "2026-12-08T16:47:39.138Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -291,7 +307,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-07T17:06:38.694Z",
+      "lastApiCheck": "2026-12-08T16:47:39.138Z",
       "ingestionStatus": "ok"
     }
   },
