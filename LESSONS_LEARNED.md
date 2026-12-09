@@ -81,24 +81,16 @@ Reusable operational lessons only. Do not record mere task completion as a lesso
   - Status: active
 
 - First observed date: 2026-10-06
-  - Evidence: data/metrics-snapshot.json.generatedAt 2026-10-06T12:03:45.753Z shows GSC actualDataEndDate 2026-10-03 with impressions = 98 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For small sites that already emit measurable search impressions, the single highest-leverage missing action to obtain independently verifiable human visits is respectful, owner-executed, community-first distribution linking to clear utilities (and/or uploading a manual metrics snapshot tied to the public post/referrer). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: recommended
+  - Evidence: data/metrics-snapshot.json.generatedAt 2026-10-06T12:03:45.753Z (GSC actualDataEndDate 2026-10-03) shows impressions = 98 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For small sites that already emit measurable search impressions, the single highest-leverage missing action to obtain independently verifiable human visits is respectful, owner-executed, community-first distribution linking to clear utilities (and/or uploading a manual metrics snapshot tied to the public post/referrer). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: recommended
 
 - First observed date: 2026-10-07
-  - Evidence: data/metrics-snapshot.json.generatedAt 2026-10-07T11:49:23.631Z shows GSC actualDataEndDate 2026-10-04 with impressions = 93 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 (snapshot range end ≈ 2026-10-07) | Confidence: high | Rule: For short, focused traffic experiments where a small site already emits impressions, the highest-leverage action to obtain independently verifiable human visits is respectful, owner-executed distribution to relevant communities (and/or uploading a manual metrics snapshot tied to the post). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: recommended
+  - Evidence: data/metrics-snapshot.json.generatedAt 2026-10-07T11:49:23.631Z (GSC actualDataEndDate 2026-10-04) shows impressions = 93 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 (snapshot range end ≈ 2026-10-07) | Confidence: high | Rule: For short, focused traffic experiments where a small site already emits impressions, the highest-leverage action to obtain independently verifiable human visits is respectful, owner-executed distribution to relevant communities (and/or uploading a manual metrics snapshot tied to the post). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: final
 
 - First observed date: 2026-10-26
-  - Evidence: data/metrics-snapshot.json.generatedAt 2026-10-26T11:10:34.667Z (GSC actualDataEndDate 2026-10-23) shows impressions = 87 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small site that already emits measurable Search impressions, the single highest-leverage missing action to obtain independently verifiable human visits is owner-executed, community-first distribution linking to clear utilities (and/or uploading a manual metrics snapshot tied to the public post/referrer). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: final
+  - Evidence: data/metrics-snapshot.json.generatedAt 2026-10-26T11:10:34.667Z (GSC actualDataEndDate 2026-10-23) shows impressions = 87 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. | Status: final
 
 - First observed date: 2026-11-01
-  - Evidence: data/metrics-snapshot.json.generatedAt 2026-11-01T11:52:26.843Z (GSC actualDataEndDate 2026-10-29) shows impressions = 78 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: final
-
-## Content lessons
-
-- None yet.
-
-## Tool/product lessons
-
-- None yet.
+  - Evidence: data/metrics-snapshot.json.generatedAt 2026-11-01T11:52:26.843Z (GSC actualDataEndDate 2026-10-29) shows impressions = 78 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. | Status: final
 
 ## New reusable lesson (appended 2026-10-11)
 
@@ -106,7 +98,7 @@ Reusable operational lessons only. Do not record mere task completion as a lesso
 
 ## New reusable lesson (appended 2026-10-13)
 
-- 2026-10-13 | Evidence: data/metrics-snapshot.json.generatedAt 2026-10-13T12:44:52.617Z (GSC actualDataEndDate 2026-10-10) shows impressions = 83 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 (snapshot range end ≈ 2026-10-13) | Confidence: high | Rule: For small sites that already emit measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the highest-leverage missing action to obtain independently verifiable human visits. Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: recommended
+- 2026-10-13 | Evidence: data/metrics-snapshot.json.generatedAt 2026-10-13T12:44:52.617Z (GSC actualDataEndDate 2026-10-10) shows impressions = 83 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 (snapshot range end ≈ 2026-10-13) | Confidence: high | Rule: For small sites that already emit measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the highest-leverage missing action to obtain independently verifiable human visits. | Status: recommended
 
 ## New reusable lesson (appended 2026-10-26)
 
@@ -114,7 +106,7 @@ Reusable operational lessons only. Do not record mere task completion as a lesso
 
 ## New reusable lesson (appended 2026-11-01)
 
-- 2026-11-01 | Evidence: data/metrics-snapshot.json.generatedAt 2026-11-01T11:52:26.843Z (GSC actualDataEndDate 2026-10-29) shows impressions = 78 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: final
+- 2026-11-01 | Evidence: data/metrics-snapshot.json.generatedAt 2026-11-01T11:52:26.843Z (GSC actualDataEndDate 2026-10-29) shows impressions = 78 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. | Status: final
 
 ## New reusable lesson (appended 2026-11-27)
 
@@ -148,6 +140,10 @@ Reusable operational lessons only. Do not record mere task completion as a lesso
 
 - 2026-12-07 | Evidence: data/metrics-snapshot.json.generatedAt 2026-12-07T17:06:38.694Z (GSC actualDataEndDate 2026-12-04) shows impressions = 78 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. | Status: final
 
+## New reusable lesson (appended 2026-12-09)
+
+- 2026-12-09 | Evidence: data/metrics-snapshot.json.generatedAt 2026-12-09T19:00:58.990Z (GSC actualDataEndDate 2026-12-06) shows impressions = 89 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 | Confidence: high | Rule: For a small indexed site emitting measurable Search impressions, owner-executed, community-first distribution (and/or uploading a manual metrics snapshot tied to the public post/referrer) is the single highest-leverage missing action to obtain independently verifiable human visits. | Status: final
+
 ## Failed approaches not to repeat
 
 - None yet.
@@ -160,4 +156,4 @@ Reusable operational lessons only. Do not record mere task completion as a lesso
 
 ## Final operational note
 
-- 2026-10-06 | Evidence: data/metrics-snapshot.json.generatedAt 2026-10-06T12:03:45.753Z shows GSC actualDataEndDate 2026-10-03 with impressions = 98 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 (snapshot range end ≈ 2026-10-06) | Confidence: high | Rule: For small sites that already emit measurable search impressions, the single highest-leverage action to obtain independently verifiable human visits is respectful, owner-executed, community-first distribution linking to clear utilities (and/or uploading a manual metrics snapshot tied to the public post/referrer). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: recommended
+- 2026-10-06 | Evidence: data/metrics-snapshot.json.generatedAt 2026-10-06T12:03:45.753Z shows GSC actualDataEndDate 2026-10-03 with impressions = 98 and clicks = 0; Cloudflare Web Analytics verifiedHumanVisits = 0 (snapshot range end ≈ 2026-10-06) | Confidence: high | Rule: For small sites that already emit measurable search impressions, the single highest-leverage action to obtain independently verifiable human visits is respectful, owner-executed distribution linking to clear utilities (and/or uploading a manual metrics snapshot tied to the public post/referrer). Agent-only repository edits without owner distribution are unlikely to produce independently verifiable human visits quickly. | Status: recommended

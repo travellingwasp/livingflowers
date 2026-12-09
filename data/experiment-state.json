@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 85,
+      "impressions": 89,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -110,9 +110,9 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "best plants for east facing window",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 46
+          "position": 63
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -190,9 +190,9 @@
           "page": "https://windowplantlab.com/north-facing-window-plants/",
           "query": "best plants for north facing window",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 83.5
+          "position": 86
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -252,6 +252,14 @@
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "north window plants",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 88.5
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
           "query": "north-facing window plants",
           "clicks": 0,
           "impressions": 2,
@@ -265,14 +273,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 80
-        },
-        {
-          "page": "https://windowplantlab.com/north-facing-window-plants/",
-          "query": "plants for a north facing window",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 86
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -299,7 +299,7 @@
           "position": 97
         }
       ],
-      "lastApiCheck": "2026-12-08T16:47:39.138Z",
+      "lastApiCheck": "2026-12-09T19:00:58.990Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -307,7 +307,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-08T16:47:39.138Z",
+      "lastApiCheck": "2026-12-09T19:00:58.990Z",
       "ingestionStatus": "ok"
     }
   },
