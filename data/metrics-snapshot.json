@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-14T22:46:58.278Z",
+  "generatedAt": "2026-12-16T01:16:33.368Z",
   "siteUrl": "https://windowplantlab.com/",
   "googleSearchConsole": {
     "status": "ok",
     "range": {
-      "startDate": "2026-11-14",
-      "endDate": "2026-12-11"
+      "startDate": "2026-11-16",
+      "endDate": "2026-12-13"
     },
-    "actualDataEndDate": "2026-12-11",
+    "actualDataEndDate": "2026-12-13",
     "dataLagDays": 3,
     "clicks": 0,
     "impressions": 96,
     "ctr": 0,
-    "position": 57.885416666666664,
+    "position": 58.416666666666664,
     "indexedPages": 6,
     "inspections": [
       {
@@ -47,20 +47,6 @@
       }
     ],
     "dailySeries": [
-      {
-        "date": "2026-11-14",
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0
-      },
-      {
-        "date": "2026-11-15",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 46.5
-      },
       {
         "date": "2026-11-16",
         "clicks": 0,
@@ -242,25 +228,23 @@
         "impressions": 0,
         "ctr": 0,
         "position": 0
+      },
+      {
+        "date": "2026-12-12",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      {
+        "date": "2026-12-13",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
       }
     ],
     "pageDailySeries": [
-      {
-        "date": "2026-11-15",
-        "page": "https://windowplantlab.com/east-facing-window-plants/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "date": "2026-11-15",
-        "page": "https://windowplantlab.com/north-facing-window-plants/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 84
-      },
       {
         "date": "2026-11-16",
         "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -556,6 +540,22 @@
         "impressions": 1,
         "ctr": 0,
         "position": 73
+      },
+      {
+        "date": "2026-12-12",
+        "page": "https://windowplantlab.com/east-facing-window-plants/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      {
+        "date": "2026-12-13",
+        "page": "https://windowplantlab.com/light-meter/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
       }
     ],
     "clickExpectation": {
@@ -760,9 +760,9 @@
         "page": "https://windowplantlab.com/north-facing-window-plants/",
         "query": "plants for north facing window",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 81.33333333333333
+        "position": 80
       },
       {
         "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -777,8 +777,8 @@
   "cloudflareWebAnalytics": {
     "status": "ok",
     "range": {
-      "start": "2026-11-14T22:47:05.407Z",
-      "end": "2026-12-14T22:47:05.407Z"
+      "start": "2026-11-16T01:16:40.495Z",
+      "end": "2026-12-16T01:16:40.495Z"
     },
     "verifiedHumanPageviews": 0,
     "verifiedHumanVisits": 0,
@@ -787,7 +787,7 @@
   },
   "liveSiteChecks": {
     "status": "ok",
-    "checkedAt": "2026-12-14T22:47:08.128Z",
+    "checkedAt": "2026-12-16T01:16:43.432Z",
     "pages": [
       {
         "url": "https://windowplantlab.com/",
