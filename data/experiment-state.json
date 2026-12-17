@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 96,
+      "impressions": 102,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -172,19 +172,11 @@
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
-          "query": "plant for east facing window",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 61
-        },
-        {
-          "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "plants for east facing window",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 67.66666666666667
+          "position": 70.5
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -228,6 +220,14 @@
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "is a north facing window good for plants",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 62
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
           "query": "north facing window plants",
           "clicks": 0,
           "impressions": 4,
@@ -241,6 +241,22 @@
           "impressions": 2,
           "ctr": 0,
           "position": 68
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "north facing windows plants",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 85
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "north west facing window plants",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 88
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -262,9 +278,9 @@
           "page": "https://windowplantlab.com/north-facing-window-plants/",
           "query": "north window plants",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 88.5
+          "position": 86.33333333333333
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -281,6 +297,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 80
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "northwest facing window plants",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 78
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -307,7 +331,7 @@
           "position": 80
         }
       ],
-      "lastApiCheck": "2026-12-16T01:16:33.368Z",
+      "lastApiCheck": "2026-12-17T11:44:01.051Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -315,7 +339,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-16T01:16:33.368Z",
+      "lastApiCheck": "2026-12-17T11:44:01.051Z",
       "ingestionStatus": "ok"
     }
   },
