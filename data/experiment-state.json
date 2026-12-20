@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 104,
+      "impressions": 107,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -150,9 +150,17 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "east facing window plants",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "position": 68
+          "position": 69.75
+        },
+        {
+          "page": "https://windowplantlab.com/east-facing-window-plants/",
+          "query": "east windows",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 71.5
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -331,7 +339,7 @@
           "position": 83.5
         }
       ],
-      "lastApiCheck": "2026-12-19T10:49:22.655Z",
+      "lastApiCheck": "2026-12-20T10:53:16.578Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -339,7 +347,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-19T10:49:22.655Z",
+      "lastApiCheck": "2026-12-20T10:53:16.578Z",
       "ingestionStatus": "ok"
     }
   },
