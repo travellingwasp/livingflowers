@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-20T10:53:16.578Z",
+  "generatedAt": "2026-12-21T13:04:22.385Z",
   "siteUrl": "https://windowplantlab.com/",
   "googleSearchConsole": {
     "status": "ok",
     "range": {
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-17"
+      "startDate": "2026-11-21",
+      "endDate": "2026-12-18"
     },
-    "actualDataEndDate": "2026-12-17",
+    "actualDataEndDate": "2026-12-18",
     "dataLagDays": 3,
     "clicks": 0,
-    "impressions": 107,
+    "impressions": 112,
     "ctr": 0,
-    "position": 61.08411214953271,
+    "position": 60.785714285714285,
     "indexedPages": 6,
     "inspections": [
       {
@@ -47,13 +47,6 @@
       }
     ],
     "dailySeries": [
-      {
-        "date": "2026-11-20",
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0
-      },
       {
         "date": "2026-11-21",
         "clicks": 0,
@@ -242,6 +235,13 @@
         "impressions": 3,
         "ctr": 0,
         "position": 72.66666666666667
+      },
+      {
+        "date": "2026-12-18",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 54.4
       }
     ],
     "pageDailySeries": [
@@ -580,11 +580,35 @@
         "impressions": 3,
         "ctr": 0,
         "position": 72.66666666666667
+      },
+      {
+        "date": "2026-12-18",
+        "page": "https://windowplantlab.com/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "date": "2026-12-18",
+        "page": "https://windowplantlab.com/north-facing-window-plants/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 85
+      },
+      {
+        "date": "2026-12-18",
+        "page": "https://windowplantlab.com/plant-distance-calculator/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
       }
     ],
     "clickExpectation": {
-      "atOnePercentCtr": 1.07,
-      "atFivePercentCtr": 5.35,
+      "atOnePercentCtr": 1.12,
+      "atFivePercentCtr": 5.6,
       "note": "Scenario values, not forecasts. Use them to avoid treating statistically expected zero clicks as a defect."
     },
     "topPageQueries": [
@@ -728,9 +752,9 @@
         "page": "https://windowplantlab.com/north-facing-window-plants/",
         "query": "north facing window plants",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0,
-        "position": 88
+        "position": 86.83333333333333
       },
       {
         "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -776,9 +800,9 @@
         "page": "https://windowplantlab.com/north-facing-window-plants/",
         "query": "north window plants",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 86.33333333333333
+        "position": 86.25
       },
       {
         "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -833,8 +857,8 @@
   "cloudflareWebAnalytics": {
     "status": "ok",
     "range": {
-      "start": "2026-11-20T10:53:23.641Z",
-      "end": "2026-12-20T10:53:23.641Z"
+      "start": "2026-11-21T13:04:30.107Z",
+      "end": "2026-12-21T13:04:30.107Z"
     },
     "verifiedHumanPageviews": 0,
     "verifiedHumanVisits": 0,
@@ -843,7 +867,7 @@
   },
   "liveSiteChecks": {
     "status": "ok",
-    "checkedAt": "2026-12-20T10:53:28.143Z",
+    "checkedAt": "2026-12-21T13:04:32.660Z",
     "pages": [
       {
         "url": "https://windowplantlab.com/",
