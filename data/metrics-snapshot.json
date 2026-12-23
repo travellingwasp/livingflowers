@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T12:45:25.391Z",
+  "generatedAt": "2026-12-23T12:23:12.996Z",
   "siteUrl": "https://windowplantlab.com/",
   "googleSearchConsole": {
     "status": "ok",
     "range": {
-      "startDate": "2026-11-22",
-      "endDate": "2026-12-19"
+      "startDate": "2026-11-23",
+      "endDate": "2026-12-20"
     },
-    "actualDataEndDate": "2026-12-19",
+    "actualDataEndDate": "2026-12-20",
     "dataLagDays": 3,
     "clicks": 0,
     "impressions": 113,
@@ -47,13 +47,6 @@
       }
     ],
     "dailySeries": [
-      {
-        "date": "2026-11-22",
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0
-      },
       {
         "date": "2026-11-23",
         "clicks": 0,
@@ -242,6 +235,13 @@
         "impressions": 2,
         "ctr": 0,
         "position": 86
+      },
+      {
+        "date": "2026-12-20",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
       }
     ],
     "pageDailySeries": [
@@ -857,8 +857,8 @@
   "cloudflareWebAnalytics": {
     "status": "ok",
     "range": {
-      "start": "2026-11-22T12:45:32.240Z",
-      "end": "2026-12-22T12:45:32.240Z"
+      "start": "2026-11-23T12:23:19.812Z",
+      "end": "2026-12-23T12:23:19.812Z"
     },
     "verifiedHumanPageviews": 0,
     "verifiedHumanVisits": 0,
@@ -867,7 +867,7 @@
   },
   "liveSiteChecks": {
     "status": "ok",
-    "checkedAt": "2026-12-22T12:45:38.662Z",
+    "checkedAt": "2026-12-23T12:23:23.015Z",
     "pages": [
       {
         "url": "https://windowplantlab.com/",
