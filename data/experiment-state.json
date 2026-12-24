@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 113,
+      "impressions": 115,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -102,9 +102,9 @@
           "page": "https://windowplantlab.com/",
           "query": "bulb planting calculator",
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 3,
           "ctr": 0,
-          "position": 24.4
+          "position": 3
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -240,7 +240,7 @@
           "clicks": 0,
           "impressions": 6,
           "ctr": 0,
-          "position": 86.83333333333333
+          "position": 87
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -339,7 +339,7 @@
           "position": 83.5
         }
       ],
-      "lastApiCheck": "2026-12-23T12:23:12.996Z",
+      "lastApiCheck": "2026-12-24T12:32:26.620Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -347,7 +347,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-23T12:23:12.996Z",
+      "lastApiCheck": "2026-12-24T12:32:26.620Z",
       "ingestionStatus": "ok"
     }
   },
