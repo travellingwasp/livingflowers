@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-26T11:44:04.508Z",
+  "generatedAt": "2026-12-27T11:51:01.472Z",
   "siteUrl": "https://windowplantlab.com/",
   "googleSearchConsole": {
     "status": "ok",
     "range": {
-      "startDate": "2026-11-26",
-      "endDate": "2026-12-23"
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-24"
     },
-    "actualDataEndDate": "2026-12-23",
+    "actualDataEndDate": "2026-12-24",
     "dataLagDays": 3,
     "clicks": 0,
-    "impressions": 118,
+    "impressions": 120,
     "ctr": 0,
-    "position": 62.8728813559322,
+    "position": 62.516666666666666,
     "indexedPages": 6,
     "inspections": [
       {
@@ -47,13 +47,6 @@
       }
     ],
     "dailySeries": [
-      {
-        "date": "2026-11-26",
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0
-      },
       {
         "date": "2026-11-27",
         "clicks": 0,
@@ -242,6 +235,13 @@
         "impressions": 5,
         "ctr": 0,
         "position": 78.8
+      },
+      {
+        "date": "2026-12-24",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 41.5
       }
     ],
     "pageDailySeries": [
@@ -604,11 +604,27 @@
         "impressions": 2,
         "ctr": 0,
         "position": 91
+      },
+      {
+        "date": "2026-12-24",
+        "page": "https://windowplantlab.com/east-facing-window-plants/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      {
+        "date": "2026-12-24",
+        "page": "https://windowplantlab.com/plant-distance-calculator/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
       }
     ],
     "clickExpectation": {
-      "atOnePercentCtr": 1.18,
-      "atFivePercentCtr": 5.9,
+      "atOnePercentCtr": 1.2,
+      "atFivePercentCtr": 6,
       "note": "Scenario values, not forecasts. Use them to avoid treating statistically expected zero clicks as a defect."
     },
     "topPageQueries": [
@@ -849,8 +865,8 @@
   "cloudflareWebAnalytics": {
     "status": "ok",
     "range": {
-      "start": "2026-11-26T11:44:11.573Z",
-      "end": "2026-12-26T11:44:11.573Z"
+      "start": "2026-11-27T11:51:08.812Z",
+      "end": "2026-12-27T11:51:08.812Z"
     },
     "verifiedHumanPageviews": 0,
     "verifiedHumanVisits": 0,
@@ -859,7 +875,7 @@
   },
   "liveSiteChecks": {
     "status": "ok",
-    "checkedAt": "2026-12-26T11:44:13.556Z",
+    "checkedAt": "2026-12-27T11:51:11.052Z",
     "pages": [
       {
         "url": "https://windowplantlab.com/",
