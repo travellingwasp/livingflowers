@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 118,
+      "impressions": 120,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -331,7 +331,7 @@
           "position": 87
         }
       ],
-      "lastApiCheck": "2026-12-26T11:44:04.508Z",
+      "lastApiCheck": "2026-12-27T11:51:01.472Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -339,7 +339,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-26T11:44:04.508Z",
+      "lastApiCheck": "2026-12-27T11:51:01.472Z",
       "ingestionStatus": "ok"
     }
   },
