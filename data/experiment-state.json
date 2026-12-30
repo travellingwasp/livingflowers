@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 112,
+      "impressions": 115,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -110,9 +110,9 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "are east facing windows good for plants",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 64
+          "position": 77
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -201,6 +201,22 @@
           "impressions": 1,
           "ctr": 0,
           "position": 71
+        },
+        {
+          "page": "https://windowplantlab.com/low-light-plant-placement-checklist/",
+          "query": "plant spots",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 78
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "are north facing windows good for plants",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 86
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
@@ -315,7 +331,7 @@
           "position": 87
         }
       ],
-      "lastApiCheck": "2026-12-29T13:36:36.692Z",
+      "lastApiCheck": "2026-12-30T12:54:08.662Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -323,7 +339,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-29T13:36:36.692Z",
+      "lastApiCheck": "2026-12-30T12:54:08.662Z",
       "ingestionStatus": "ok"
     }
   },
