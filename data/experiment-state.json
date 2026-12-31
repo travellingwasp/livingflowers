@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 115,
+      "impressions": 120,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -134,9 +134,9 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "east facing window",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 86
+          "position": 89.5
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -145,6 +145,14 @@
           "impressions": 3,
           "ctr": 0,
           "position": 69.66666666666667
+        },
+        {
+          "page": "https://windowplantlab.com/east-facing-window-plants/",
+          "query": "east facing window light",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 71
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -158,9 +166,9 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "east window plants",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 74
+          "position": 72.5
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -182,6 +190,14 @@
           "page": "https://windowplantlab.com/east-facing-window-plants/",
           "query": "houseplants for east facing window",
           "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 72
+        },
+        {
+          "page": "https://windowplantlab.com/east-facing-window-plants/",
+          "query": "is an east facing window good for plants",
+          "clicks": 0,
           "impressions": 1,
           "ctr": 0,
           "position": 75
@@ -193,6 +209,14 @@
           "impressions": 4,
           "ctr": 0,
           "position": 74
+        },
+        {
+          "page": "https://windowplantlab.com/east-facing-window-plants/",
+          "query": "plants for east facing windows",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 69
         },
         {
           "page": "https://windowplantlab.com/east-facing-window-plants/",
@@ -326,12 +350,20 @@
           "page": "https://windowplantlab.com/north-facing-window-plants/",
           "query": "plants for north facing windows",
           "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 90
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "plants north facing window",
+          "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 87
+          "position": 91
         }
       ],
-      "lastApiCheck": "2026-12-30T12:54:08.662Z",
+      "lastApiCheck": "2026-12-31T13:11:45.115Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -339,7 +371,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-30T12:54:08.662Z",
+      "lastApiCheck": "2026-12-31T13:11:45.115Z",
       "ingestionStatus": "ok"
     }
   },
