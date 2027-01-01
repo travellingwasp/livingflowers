@@ -94,7 +94,7 @@
     },
     "googleSearchConsole": {
       "apiConfigured": true,
-      "impressions": 120,
+      "impressions": 118,
       "clicks": 0,
       "indexedPages": 6,
       "queries": [
@@ -316,14 +316,6 @@
         },
         {
           "page": "https://windowplantlab.com/north-facing-window-plants/",
-          "query": "north west window",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 74
-        },
-        {
-          "page": "https://windowplantlab.com/north-facing-window-plants/",
           "query": "north window plants",
           "clicks": 0,
           "impressions": 4,
@@ -361,9 +353,25 @@
           "impressions": 1,
           "ctr": 0,
           "position": 91
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "plants that like north facing windows",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 88
+        },
+        {
+          "page": "https://windowplantlab.com/north-facing-window-plants/",
+          "query": "what plants like north facing windows",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 89
         }
       ],
-      "lastApiCheck": "2026-12-31T13:11:45.115Z",
+      "lastApiCheck": "2027-01-01T13:43:31.927Z",
       "ingestionStatus": "ok"
     },
     "cloudflareWebAnalytics": {
@@ -371,7 +379,7 @@
       "verifiedHumanVisits": 0,
       "topPages": [],
       "referrers": [],
-      "lastApiCheck": "2026-12-31T13:11:45.115Z",
+      "lastApiCheck": "2027-01-01T13:43:31.927Z",
       "ingestionStatus": "ok"
     }
   },
